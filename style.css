@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub - Online Learning Platform</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #2b2bff;
+            padding: 15px;
+            color: #fff;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        header {
+            background: url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+            height: 70vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 3.5rem;
+            text-shadow: 0 0 10px black;
+        }
+
+        /* Sections */
+        section {
+            padding: 50px;
+            text-align: center;
+        }
+
+        /* Courses */
+        .course-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .course {
+            background: white;
+            padding: 20px;
+            width: 260px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+            transition: 0.3s ease;
+        }
+        .course:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px #aaa;
+        }
+        .course img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        /* Footer */
+        footer {
+            background: #2b2bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#teachers">Teachers</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header>
+        <h1>Welcome to LearnHub</h1>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About LearnHub</h2>
+        <p>LearnHub is an online learning platform offering high-quality courses 
+           across technology, business, design, and more.  
+           Learn anytime, anywhere!</p>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses">
+        <h2>Our Popular Courses</h2>
+
+        <div class="course-container">
+            <div class="course">
+                <img src="https://via.placeholder.com/260x150" alt="Course 1">
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS, JavaScript and build modern websites.</p>
+            </div>
+
+            <div class="course">
+                <img src="https://via.placeholder.com/260x150" alt="Course 2">
+                <h3>Graphic Design</h3>
+                <p>Master Photoshop, Illustrator and creative design skills.</p>
+            </div>
+
+            <div class="course">
+                <img src="https://via.placeholder.com/260x150" alt="Course 3">
+                <h3>Data Science</h3>
+                <p>Learn Python, AI, and machine learning fundamentals.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section id="teachers">
+        <h2>Our Expert Instructors</h2>
+        <p>We bring industry professionals to guide your learning journey.</p>
+
+        <div class="course-container">
+            <div class="course">
+                <img src="https://cds.cdm.depaul.edu/wp-content/uploads/2016/11/smiling-female-teacher-with-long-hair-in-front-of-chalk-board.jpg" alt="Teacher 1">
+                <h3>Sarah Smith</h3>
+                <p>Full Stack Developer</p>
+            </div>
+
+            <div class="course">
+                <img src="https://media.istockphoto.com/id/515264474/photo/happy-bearded-male-teacher-at-desk-looking-to-camera.jpg?s=612x612&w=0&k=20&c=oc-7tkgcyL59HDnK-ONlEYfaqBUoxxW_BzBMijhqB7Y=" alt="Teacher 2">
+                <h3>Mark Wilson</h3>
+                <p>Data Scientist</p>
+            </div>
+
+            <div class="course">
+                <img src="https://media.istockphoto.com/id/1160693995/photo/lets-learn-something-new-today.jpg?s=612x612&w=0&k=20&c=7fxYiQ3Pjfwj5hyLAa57jUeuO4jc4LL821_OFMBbfbk=" alt="Teacher 3">
+                <h3>Emily Johnson</h3>
+                <p>Graphic Designer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: support@learnhub.com</p>
+        <p>Phone: +123 456 7890</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 LearnHub - All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
